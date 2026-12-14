@@ -201,7 +201,3 @@ Questions about this policy, or about privacy in HiScore:
   HiScore.dev@gmail.com
 
 We aim to reply within a few business days.
-
-================================================================================
-End of privacy policy.
-================================================================================
