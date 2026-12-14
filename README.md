@@ -1,15 +1,3 @@
-================================================================================
-NOT PART OF THE POLICY - DELETE THIS BLOCK BEFORE PUBLISHING
-================================================================================
-Replace both [EFFECTIVE DATE] markers below with the date you publish this page,
-then delete everything above the "PRIVACY POLICY" line.
-
-Host the result at a public URL, and use the same URL in:
-  - App Store Connect > App Privacy > Privacy Policy URL
-  - HiScore > Settings > Privacy Policy (in-app link)
-================================================================================
-
-
 PRIVACY POLICY
 HiScore
 Effective date: [EFFECTIVE DATE]
