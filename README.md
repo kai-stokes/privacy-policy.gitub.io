@@ -1,7 +1,7 @@
 PRIVACY POLICY
 HiScore
-Effective date: [EFFECTIVE DATE]
-Last updated: [EFFECTIVE DATE]
+Effective date: 12/14/2026
+Last updated: 12/14/2026
 
 --------------------------------------------------------------------------------
 1. THE SHORT VERSION
@@ -15,7 +15,7 @@ third-party software development kits of any kind.
 --------------------------------------------------------------------------------
 2. WHO WE ARE
 --------------------------------------------------------------------------------
-HiScore is developed and published by Kai Stokes ("we", "us", "our").
+HiScore is developed and published by Kai Stokes with the help of Jacky Li.
 
 This policy covers the HiScore app for iPads. It does not cover the
 App Store itself, Apple's own services, or any website you reach by tapping a
@@ -197,7 +197,7 @@ policy. If you do not, you can stop using the app and delete it.
 --------------------------------------------------------------------------------
 Questions about this policy, or about privacy in HiScore:
 
-  Kai Stokes
+  Kai Stokes and Jacky Li
   HiScore.dev@gmail.com
 
 We aim to reply within a few business days.
